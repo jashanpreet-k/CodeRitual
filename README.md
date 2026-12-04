@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/jashanpreet-k/CodeRitual/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/jashanpreet-k/CodeRitual/tree/master/0199-binary-tree-right-side-view) |
 | [0301-remove-invalid-parentheses](https://github.com/jashanpreet-k/CodeRitual/tree/master/0301-remove-invalid-parentheses) |
+| [0662-maximum-width-of-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0662-maximum-width-of-binary-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/jashanpreet-k/CodeRitual/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/jashanpreet-k/CodeRitual/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/jashanpreet-k/CodeRitual/tree/master/1267-count-servers-that-communicate) |
@@ -333,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/jashanpreet-k/CodeRitual/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0543-diameter-of-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0662-maximum-width-of-binary-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/jashanpreet-k/CodeRitual/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/jashanpreet-k/CodeRitual/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/jashanpreet-k/CodeRitual/tree/master/1267-count-servers-that-communicate) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/jashanpreet-k/CodeRitual/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0543-diameter-of-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0662-maximum-width-of-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Search Tree
 |  |
@@ -402,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/jashanpreet-k/CodeRitual/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0543-diameter-of-binary-tree) |
+| [0662-maximum-width-of-binary-tree](https://github.com/jashanpreet-k/CodeRitual/tree/master/0662-maximum-width-of-binary-tree) |
 ## Number Theory
 |  |
 | ------- |
